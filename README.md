@@ -31,6 +31,3 @@ npm run dev
 📧 piruthivishanth@gmail.com  
 🔗 [LinkedIn](https://www.linkedin.com/in/piruthivi-shanth)  
 🐙 [GitHub](https://github.com/piruthivi68)
-## Customize
-
-All content is in `src/data.js` — update your projects, skills, certifications etc. there.
