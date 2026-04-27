@@ -63,7 +63,7 @@ export default function Hero() {
             <div className={styles.ring1} />
             <div className={styles.ring2} />
             <img
-               src="http://localhost:5173/photo.jpeg"
+               src="/photo.jpeg"
                alt="Piruthivi Shanthakumar"
                className={styles.photo}
              />
